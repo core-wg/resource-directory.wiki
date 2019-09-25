@@ -1,5 +1,7 @@
 On this page, different deployment scenarios are collected, in hope to be useful in the discussion of finding which means of discovery to recommend in which scenarios.
 
+"Opportunistic RDs" are a use case described in [resource-directory-extensions](https://tools.ietf.org/html/draft-amsuess-core-resource-directory-extensions-01).
+
 Managed networks
 ================
 
@@ -38,10 +40,3 @@ Ad-hoc networks
 a la "opening an access point from my phone"
 
 * opportunistic RDs
-
-Opportunistic RDs
-=================
-
-(This was planned for [resource-directory-extensions](https://tools.ietf.org/html/draft-amsuess-core-resource-directory-extensions-00) but is described here for the time being)
-
-Devices that can't claim to be central to the network but capable enough to do it may run an "opportunistic RD": Try listening for an RDAO and asking on All CoRE Resource Directories, and of nobody answers, start and RD and announce themselves. They should poll for RDs regularly, find a leader and might even want to forward their own registrations.
